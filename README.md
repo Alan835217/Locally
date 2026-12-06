@@ -1,5 +1,9 @@
 # Locally
 
+<div align = "center">
+   <img src = "./assets/logo-256.png" alt = "Locally Logo" width="120" />
+</div>
+
 **Private browser tools. Your files never leave the tab.**
 
 Locally is a static, client-side toolbox: compress a photo for an exam form, merge PDFs, unzip an archive, format JSON, run an EMI, generate a QR code. Every tool runs as JavaScript in *your* browser. There is no upload API, no account, and no server-side copy of what you drop in.
@@ -8,6 +12,16 @@ Built by **[Parmeshwar Kumar Mahto](https://github.com/Alan835217)**.
 
 [Features](#what-you-can-do) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Repo layout](#repo-layout) · [For contributors](#for-nerds--contributors)
 
+---
+## Screenshots
+---
+![](./Screenshots/one.png)
+---
+---
+![](./Screenshots/two.png)
+---
+---
+![](./Screenshots/three.png)
 ---
 
 ## Why this exists
@@ -206,14 +220,10 @@ PRs that add a 20th colour-filter clone will be closed. PRs that fix a real work
 ## Author
 
 **Parmeshwar Kumar Mahto**  
-GitHub: [Alan835217](https://github.com/Alan835217) — other projects live there.
+GitHub: [Alan835217](https://github.com/Alan835217) 
 
 ---
 
 ## License
 
-MIT. Use it, fork it, host it. Don’t pretend you wrote it.
-
-```
-Copyright (c) 2026 Parmeshwar Kumar Mahto
-```
+MIT
