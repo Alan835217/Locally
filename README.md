@@ -1,5 +1,9 @@
 # Locally
 
+<div align = "center">
+   <img src = "./assets/logo-256.png" alt = "Locally Logo" width="120" />
+</div>
+
 **Private browser tools. Your files never leave the tab.**
 
 Locally is a static, client-side toolbox: compress a photo for an exam form, merge PDFs, unzip an archive, format JSON, run an EMI, generate a QR code. Every tool runs as JavaScript in *your* browser. There is no upload API, no account, and no server-side copy of what you drop in.
@@ -24,7 +28,16 @@ Most “free online tools” quietly POST your marksheet, Aadhaar scan, or sourc
 Some tools pull a **helper library from a CDN on first use** (PDF, ZIP, barcodes). After that, work still happens on-device. The **app shell is React** (Vite); each tool still runs in the browser with Canvas, Web Crypto, and `pdf-lib`.
 
 ---
-
+## Screenshots
+---
+![](./Screenshots/one.png)
+---
+---
+![](./Screenshots/two.png)
+---
+---
+![](./Screenshots/three.png)
+---
 ## What you can do
 
 150+ tools, grouped the way people actually look for them:
@@ -212,8 +225,5 @@ GitHub: [Alan835217](https://github.com/Alan835217) — other projects live ther
 
 ## License
 
-MIT. Use it, fork it, host it. Don’t pretend you wrote it.
+MIT
 
-```
-Copyright (c) 2026 Parmeshwar Kumar Mahto
-```
